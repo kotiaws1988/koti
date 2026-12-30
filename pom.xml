@@ -4,7 +4,6 @@
 	<artifactId>TrainBook</artifactId>
 	<version>1.0.0-SNAPSHOT</version>
 	<packaging>war</packaging>
-	
 	<build>
 		<sourceDirectory>src</sourceDirectory>
 		<resources>
