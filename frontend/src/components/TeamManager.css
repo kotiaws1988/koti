@@ -1,0 +1,14 @@
+.team-manager p { margin: .25rem 0 1rem; color: #64748b; }
+.team-manager form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .9rem; }
+.team-manager label { display: grid; gap: .35rem; font-size: .8rem; font-weight: 600; }
+.team-manager input, .team-manager textarea { width: 100%; padding: .6rem .7rem; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; }
+.team-manager-wide { grid-column: 1 / -1; }
+.team-manager button { padding: .55rem 1rem; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; cursor: pointer; }
+.team-manager button.primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.team-manager-actions { display: flex; align-items: center; gap: .6rem; }
+.team-manager img, .team-manager li > span { width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: cover; }
+.team-manager li > span { display: grid; place-items: center; background: #dbeafe; color: #1d4ed8; font-weight: 700; }
+.team-manager ul { margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.team-manager li { display: flex; align-items: center; gap: .8rem; padding: .7rem 0; border-top: 1px solid #e2e8f0; }
+.team-manager li > div { flex: 1; min-width: 0; display: grid; }
+.team-manager li small { color: #64748b; }

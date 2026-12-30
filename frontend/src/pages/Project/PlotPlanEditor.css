@@ -1,0 +1,174 @@
+.plan-editor {
+  border: 1px solid #dde4df;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+.plan-editor-header {
+  min-height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 14px;
+  border-bottom: 1px solid #dde4df;
+}
+.plan-editor-header h3 { margin: 0 0 3px; font-size: 14px; }
+.plan-editor-header p { margin: 0; color: #68766f; font-size: 11px; }
+.plan-tools, .zoom-controls { display: flex; align-items: center; gap: 5px; }
+.plan-tools button, .zoom-controls button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #d9e1dc;
+  border-radius: 6px;
+  background: white;
+  color: #65736c;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.plan-tools button.active { background: #1f6650; border-color: #1f6650; color: white; }
+.plan-editor { width: 100%; }
+.plan-workspace {
+  height: 620px;
+  display: grid;
+  grid-template-columns: 175px minmax(0, 1fr);
+  background: #eef2ef;
+}
+.plan-layers {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 12px;
+  border-right: 1px solid #d7dfda;
+  background: #fafbfa;
+}
+.plan-layers > span { color: #8a9690; font-size: 9px; font-weight: 800; letter-spacing: 1px; }
+.plan-layers label { display: flex; align-items: center; gap: 7px; color: #526159; font-size: 10px; }
+.plan-layers label i { width: 10px; height: 10px; border-radius: 2px; }
+.layer-boundary { border: 2px solid #1f6650; }
+.layer-road { background: #718179; }
+.layer-plot { background: #bde2ca; border: 1px solid #77a887; }
+.boundary-presets { display: grid; gap: 5px; margin-top: 12px; }
+.boundary-presets small { color: #8a9690; font-size: 9px; }
+.boundary-presets button {
+  height: 32px;
+  border: 1px solid #d7dfda;
+  border-radius: 5px;
+  background: white;
+  color: #526159;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 7px;
+  font-size: 9px;
+  cursor: pointer;
+}
+.boundary-presets button.active { border-color: #1f6650; background: #edf5ef; color: #174d3d; }
+.shape-icon { display: inline-block; width: 13px; height: 10px; border: 1.5px solid currentColor; }
+.shape-icon.square { width: 11px; height: 11px; }
+.shape-icon.irregular { height: 11px; clip-path: polygon(15% 0, 100% 20%, 82% 100%, 0 78%); background: currentColor; border: 0; }
+.coordinate-readout { margin-top: auto; border-top: 1px solid #dde4df; padding-top: 12px; }
+.coordinate-readout small, .coordinate-readout strong, .coordinate-readout span { display: block; }
+.coordinate-readout small { color: #8a9690; margin-bottom: 5px; }
+.coordinate-readout strong { font-size: 12px; }
+.coordinate-readout span { color: #68766f; font-size: 10px; margin-top: 3px; }
+.float-number-control { display: grid; grid-template-columns: 1fr 34px; gap: 5px; margin-top: 10px; }
+.float-number-control label { grid-column: 1 / -1; color: #68766f; font-size: 9px; }
+.float-number-control input { min-width: 0; height: 30px; border: 1px solid #d7dfda; border-radius: 5px; padding: 4px 6px; }
+.float-number-control button { height: 30px; border: 1px solid #1f6650; border-radius: 5px; background: #1f6650; color: white; font-size: 9px; padding: 0 6px; }
+.plan-canvas-wrap { overflow: auto; display: grid; place-items: center; padding: 18px; }
+.plan-canvas { width: min(1000px, calc(100vw - 520px)); min-width: 720px; height: 550px; transform-origin: center; transition: transform .15s ease; }
+.plan-canvas svg { width: 100%; height: 100%; cursor: crosshair; background: white; border: 1px solid #cbd6cf; }
+.boundary-polygon { fill: rgba(31, 102, 80, .08); stroke: #1f6650; stroke-width: 7; stroke-dasharray: 14 8; }
+.boundary-point { fill: white; stroke: #1f6650; stroke-width: 5; cursor: grab; touch-action: none; }
+.boundary-point:active { cursor: grabbing; }
+.trace-polyline { fill: rgba(31,102,80,.12); stroke: #174d3d; stroke-width: 5; stroke-dasharray: 12 7; }
+.trace-point { fill: white; stroke: #174d3d; stroke-width: 5; }
+.float-point { fill: white; stroke: #174d3d; stroke-width: 5; cursor: grab; touch-action: none; }
+.float-point:active { cursor: grabbing; }
+.plan-canvas svg.pan-mode { cursor: grab; }
+.trace-float-control { display: grid; gap: 5px; border: 1px solid #dde4df; border-radius: 6px; background: #fafbfa; padding: 8px; }
+.trace-float-control small, .trace-float-control span { color: #68766f; font-size: 9px; }
+.trace-float-control label { color: #526159; font-size: 9px; }
+.trace-float-control input { min-width: 0; height: 30px; border: 1px solid #d7dfda; border-radius: 5px; padding: 5px 7px; }
+.trace-float-control button { height: 30px; border: 1px solid #1f6650; border-radius: 5px; background: #1f6650; color: white; font-size: 9px; }
+.trace-float-control button.clear { border-color: #d7dfda; background: white; color: #68766f; }
+.snap-icon { font-size: 9px; font-weight: 800; }
+.main-road { fill: #718179; }
+.amenity-shape { stroke-width: 3; }
+.amenity-park { fill: #79b98a; stroke: #4d815d; }
+.amenity-pool { fill: #72b7d1; stroke: #3f839f; }
+.amenity-gym, .amenity-clubhouse { fill: #9c86bd; stroke: #725a91; }
+.amenity-parking { fill: #d6bd86; stroke: #a58a50; }
+.amenity-label { fill: #17382f; font-size: 18px; font-weight: 800; pointer-events: none; }
+.road-label { fill: white; font-size: 20px; font-weight: 800; letter-spacing: 5px; }
+.plan-float { fill: #bde2ca; stroke: #77a887; stroke-width: 3; cursor: grab; touch-action: none; }
+.plan-float:active { cursor: grabbing; }
+.plan-float:hover { fill: #dceadf; }
+.plan-float.selected { fill: #7fb89b; stroke: #174d3d; stroke-width: 7; }
+.float-label { fill: #17382f; font-size: 24px; font-weight: 800; letter-spacing: 1px; pointer-events: none; }
+.area-label { fill: #526159; font-size: 14px; font-weight: 700; letter-spacing: .5px; pointer-events: none; }
+.plan-editor-footer {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 12px;
+  border-top: 1px solid #dde4df;
+  background: #fafbfa;
+}
+.plan-status { color: #68766f; font-size: 10px; }
+.plan-status b { color: #526159; margin-left: 6px; }
+.ready-dot { width: 7px; height: 7px; display: inline-block; border-radius: 50%; background: #4b9a72; margin-right: 6px; }
+.zoom-controls span { min-width: 42px; text-align: center; color: #68766f; font-size: 10px; }
+.zoom-controls button { width: 30px; height: 30px; }
+
+.saved-plan-canvas {
+  width: 100%;
+  aspect-ratio: 10 / 6;
+  min-height: 380px;
+  background: #edf1ec;
+  border: 1px solid #ccd6cf;
+}
+.saved-boundary { fill: rgba(31,102,80,.06); stroke: #1f6650; stroke-width: 8; stroke-dasharray: 18 10; }
+.saved-road { fill: #718179; stroke: #718179; }
+.saved-plot { stroke-width: 4; cursor: pointer; }
+.saved-available { fill: #bde2ca; stroke: #77a887; }
+.saved-booked { fill: #efb1a5; stroke: #b96b5f; }
+.saved-selected { stroke: #17251f; stroke-width: 8; }
+.saved-plot-label { fill: #17382f; font-size: 24px; font-weight: 800; pointer-events: none; }
+
+.layout-amenity-list { display: grid; gap: 4px; }
+.layout-amenity-list small { color: #8a9690; font-size: 9px; }
+.layout-amenity-list button { min-height: 28px; border: 0; background: transparent; color: #526159; display: flex; align-items: center; gap: 6px; text-align: left; font-size: 9px; padding: 3px 0; cursor: pointer; }
+.layout-amenity-list button span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.amenity-list-dot { width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; }
+.amenity-list-park { background: #79b98a; }
+.amenity-list-pool { background: #72b7d1; }
+.amenity-list-gym, .amenity-list-clubhouse { background: #9c86bd; }
+.amenity-list-parking { background: #d6bd86; }
+.selected-object-control { display: grid; gap: 5px; border-top: 1px solid #dde4df; border-bottom: 1px solid #dde4df; padding: 8px 0; }
+.selected-object-control label { color: #68766f; font-size: 9px; }
+.selected-object-control input { height: 30px; min-width: 0; border: 1px solid #d7dfda; border-radius: 5px; padding: 5px 7px; }
+.selected-object-control div { display: flex; gap: 5px; }
+.selected-object-control button { height: 28px; border: 1px solid #1f6650; border-radius: 5px; background: #1f6650; color: white; font-size: 9px; flex: 1; }
+.selected-object-control button.delete { border-color: #c95b4b; background: white; color: #c95b4b; }
+
+.sample-plan-button { width: 34px; height: 34px; border: 1px solid #d9e1dc; border-radius: 6px; background: white; color: #65736c; display: grid; place-items: center; text-decoration: none; }
+.plan-upload-button { width: 34px; height: 34px; border: 1px solid #d9e1dc; border-radius: 6px; background: white; color: #65736c; display: grid; place-items: center; cursor: pointer; }
+.plan-upload-button input { display: none; }
+.plan-image-panel { display: grid; gap: 5px; margin: 8px 0; padding: 8px; border: 1px solid #dde4df; border-radius: 6px; background: #fafbfa; }
+.plan-image-name { display: flex; align-items: center; gap: 5px; min-width: 0; color: #526159; font-size: 9px; }
+.plan-image-name span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.plan-image-panel label { display: grid; grid-template-columns: 48px 1fr 28px; align-items: center; gap: 4px; color: #68766f; font-size: 8px; }
+.plan-image-panel label input { min-width: 0; width: 100%; }
+.plan-image-panel label b { text-align: right; }
+.remove-plan-image { height: 28px; border: 1px solid #c95b4b; border-radius: 5px; background: white; color: #c95b4b; display: flex; align-items: center; justify-content: center; gap: 5px; font-size: 9px; }
+
+@media (max-width: 900px) {
+  .plan-workspace { grid-template-columns: 1fr; height: 480px; }
+  .plan-layers { display: none; }
+  .plan-canvas { width: 620px; min-width: 620px; height: 420px; }
+}

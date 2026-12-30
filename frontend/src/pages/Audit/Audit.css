@@ -1,0 +1,10 @@
+.audit-page { display: grid; gap: 14px; }
+.audit-header { display: flex; align-items: center; justify-content: space-between; }
+.audit-header span { color: #87958e; font-size: 9px; font-weight: 800; letter-spacing: 1px; }
+.audit-header h2 { margin: 4px 0 0; }
+.audit-count { display: grid; grid-template-columns: auto auto; align-items: center; column-gap: 7px; color: #1f6650; }
+.audit-count small { grid-column: 1 / -1; text-align: right; color: #87958e; }
+.audit-table-wrap { overflow-x: auto; }
+.audit-loading { min-height: 240px; display: grid; place-items: center; color: #68766f; }
+.audit-user, .audit-entity { display: flex; align-items: center; gap: 5px; }
+.audit-action { display: inline-block; border-radius: 999px; background: #e7f1ec; color: #1f6650; padding: 4px 8px; font-size: 10px; font-weight: 800; }

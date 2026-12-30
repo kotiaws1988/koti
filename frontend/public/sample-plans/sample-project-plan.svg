@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eef3ef"/>
+  <path d="M80 120 L1080 120 L1120 650 L940 720 L180 680 L80 560 Z" fill="#f8faf8" stroke="#315f4d" stroke-width="10"/>
+  <path d="M80 120 L1080 120 L1080 210 L80 210 Z" fill="#718179"/>
+  <text x="580" y="175" fill="#fff" font-family="Arial" font-size="28" text-anchor="middle" font-weight="700">MAIN ACCESS ROAD</text>
+  <path d="M500 210 L580 210 L580 650 L500 650 Z" fill="#718179"/>
+  <g fill="#bde2ca" stroke="#77a887" stroke-width="5" font-family="Arial" text-anchor="middle">
+    <rect x="170" y="260" width="150" height="110"/><text x="245" y="305" fill="#17382f" font-size="22" font-weight="700">PLOT 1</text><text x="245" y="332" fill="#526159" font-size="16">120 SQ.YD</text>
+    <rect x="330" y="260" width="150" height="110"/><text x="405" y="305" fill="#17382f" font-size="22" font-weight="700">PLOT 2</text><text x="405" y="332" fill="#526159" font-size="16">150 SQ.YD</text>
+    <rect x="170" y="380" width="150" height="110"/><text x="245" y="425" fill="#17382f" font-size="22" font-weight="700">PLOT 3</text><text x="245" y="452" fill="#526159" font-size="16">135 SQ.YD</text>
+    <rect x="330" y="380" width="150" height="110"/><text x="405" y="425" fill="#17382f" font-size="22" font-weight="700">PLOT 4</text><text x="405" y="452" fill="#526159" font-size="16">145 SQ.YD</text>
+  </g>
+  <g fill="#efb1a5" stroke="#b96b5f" stroke-width="5" font-family="Arial" text-anchor="middle">
+    <rect x="170" y="500" width="150" height="110"/><text x="245" y="545" fill="#17382f" font-size="22" font-weight="700">PLOT 5</text><text x="245" y="572" fill="#526159" font-size="16">160 SQ.YD</text>
+  </g>
+  <rect x="610" y="260" width="220" height="170" rx="12" fill="#79b98a" stroke="#4d815d" stroke-width="5"/><text x="720" y="330" fill="#17382f" font-family="Arial" font-size="24" text-anchor="middle" font-weight="700">CENTRAL PARK</text>
+  <rect x="850" y="260" width="180" height="150" rx="12" fill="#72b7d1" stroke="#3f839f" stroke-width="5"/><text x="940" y="330" fill="#17382f" font-family="Arial" font-size="22" text-anchor="middle" font-weight="700">SWIMMING POOL</text>
+  <rect x="610" y="450" width="210" height="150" rx="12" fill="#9c86bd" stroke="#725a91" stroke-width="5"/><text x="715" y="520" fill="#17382f" font-family="Arial" font-size="22" text-anchor="middle" font-weight="700">GYM + CLUBHOUSE</text>
+  <rect x="850" y="430" width="180" height="170" rx="12" fill="#d6bd86" stroke="#a58a50" stroke-width="5"/><text x="940" y="520" fill="#17382f" font-family="Arial" font-size="22" text-anchor="middle" font-weight="700">PARKING</text>
+  <g fill="#17382f" font-family="Arial"><text x="100" y="760" font-size="18">NORTH</text><path d="M115 740 L115 710 L105 725 M115 710 L125 725" fill="none" stroke="#17382f" stroke-width="4"/></g>
+</svg>
